@@ -1,0 +1,35 @@
+{
+  "name": "@medical_platform/shared",
+  "description": "Shared library for the microservices medical platform project",
+  "author": "Mohammed Amine Ait Mekideche",
+  "license": "MIT",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "rxjs": "^7.8.0",
+    "speakeasy": "^2.0.0"
+  },
+  "devDependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/config": "^3.0.0",
+    "@nestjs/jwt": "^10.0.0",
+    "@nestjs/microservices": "^10.0.0",
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.3.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "files": [
+    "dist"
+    ]
+}
