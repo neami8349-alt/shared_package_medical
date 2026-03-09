@@ -1,5 +1,5 @@
 {
-  "name": "@medical_platform/shared",
+  "name": "medical_platform_shared",
   "description": "Shared library for the microservices medical platform project",
   "author": "Mohammed Amine Ait Mekideche",
   "license": "MIT",
