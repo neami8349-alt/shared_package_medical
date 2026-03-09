@@ -3,7 +3,7 @@
   "description": "Shared library for the microservices medical platform project",
   "author": "Mohammed Amine Ait Mekideche",
   "license": "MIT",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -27,7 +27,20 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   },
-  "keywords": [],
+  "keywords": [
+    "nestjs",
+    "microservices",
+    "shared",
+    "library",
+    "jwt",
+    "authentication",
+    "authorization",
+    "decorators",
+    "kafka",
+    "typescript",
+    "medical-platform",
+    "common"
+    ],
   "type": "commonjs",
   "files": [
     "dist"
