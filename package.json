@@ -15,6 +15,7 @@
     "@grpc/grpc-js": "^1.14.3",
     "@grpc/proto-loader": "^0.8.0",
     "@nestjs-modules/ioredis": "^2.2.1",
+    "@nestjs/microservices": "^11.1.18",
     "jsonwebtoken": "^9.0.3",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",

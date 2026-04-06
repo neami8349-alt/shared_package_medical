@@ -20,3 +20,9 @@ yarn-error.log*
 
 # Optional: coverage
 coverage/
+
+# dist folder for compiled JavaScript files
+dist/
+dist/**/*.js
+dist/**/*.d.ts
+dist/**/*.map
